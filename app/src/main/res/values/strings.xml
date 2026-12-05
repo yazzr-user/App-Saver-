@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">App Saver</string>
+    <string name="tile_protection_label">App Saver</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_protection_name">Protection Service</string>
+    <string name="channel_protection_desc">Persistent protection status, active game shield, and RAM/battery telemetry</string>
+    <string name="channel_alerts_name">Process &amp; Recovery Alerts</string>
+    <string name="channel_alerts_desc">Alerts when a protected app exits or App Saver recovers after reboot</string>
+
+    <!-- Navigation & Screen Titles -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_gaming">Game Bar</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_app_icon">App icon for %1$s</string>
+    <string name="cd_protection_toggle">Toggle background protection</string>
+    <string name="cd_game_mode_toggle">Toggle Gaming Protection Mode</string>
+    <string name="cd_resume_app">Resume %1$s</string>
+    <string name="cd_app_battery_settings">Open Android battery settings for %1$s</string>
+    <string name="cd_refresh_telemetry">Refresh device telemetry</string>
+</resources>
